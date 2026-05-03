@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МотоРоссия - Главная</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <span>Мото<span class="red-text">Россия</span></span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Главная</a></li>
+                <li><a href="races.html">Календарь событий</a></li>
+                <li><a href="shop.html">Сувениры</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1> <span class="red-text">Мото</span>Россия<span class="red-text">2026</span> </h1>
+                <p>Новая эра мотоциклетных шоссейно-кольцевых гонок с экологичными технологиями и рекордными скоростями</p>
+                <a href="#about" class="btn">Узнать больше</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="countdown-section">
+        <div class="countdown-container">
+            <div class="countdown-glass-card" style="background-image: url('foto/countdown-bg.jpg');">
+                <div class="countdown-overlay"></div>
+                <div class="countdown-content">
+                    <div class="countdown-text">
+                        <h2>До следующего этапа чемпионата <span class="red-text">МотоРоссия 2026</span> осталось:</h2>
+                        <p>Этап пройдет на трассе Moscow Raceway<br>10-12 июля 2026 года</p>
+                    </div>
+                    <div class="countdown-timer" id="countdownTimer">
+                        <div class="timer-block">
+                            <span class="timer-number" id="days">00</span>
+                            <span class="timer-label">Дней</span>
+                        </div>
+                        <div class="timer-separator">:</div>
+                        <div class="timer-block">
+                            <span class="timer-number" id="hours">00</span>
+                            <span class="timer-label">Часов</span>
+                        </div>
+                        <div class="timer-separator">:</div>
+                        <div class="timer-block">
+                            <span class="timer-number" id="minutes">00</span>
+                            <span class="timer-label">Минут</span>
+                        </div>
+                        <div class="timer-separator">:</div>
+                        <div class="timer-block">
+                            <span class="timer-number" id="seconds">00</span>
+                            <span class="timer-label">Секунд</span>
+                        </div>
+                    </div>
+                    <div class="countdown-event-date">
+                        <i class="fas fa-flag-checkered"></i> 3-й этап: 10-12 июля 2026, старт 10 июля в 10:00 MSK
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="news-section">
+        <div class="container">
+            <h2 class="section-title">Последние новости</h2>
+            
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-img">
+                        <img src="foto/motoves.jfif" class="placeholder-img" >
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">3 апреля 2026</span>
+                        <h3>Выставка Мотовесна в 2026</h3>
+                        <p>В четверг, на площадке выставочного центра парка «Патриот» в Подмосковье открылась ежегодная, 10-я по счету мотоциклетная выставка «Мотовесна».</p>
+                    </div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-img">
+                        <img src="foto/ducn.jpg" class="placeholder-img" >
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">27 марта 2026</span>
+                        <h3>Самый дорогой супербайк в истории</h3>
+                        <p>247-сильный Ducati Superleggera V4 Centenario с карбоновым шасси и тормозами представлен на USGP, стоимостью более 13000000 рублей</p>
+                    </div>
+                </div>
+                
+                <div class="news-card">
+                    <div class="news-img">
+                        <img src="foto/motosalon.webp" class="placeholder-img" >
+                    </div>
+                    <div class="news-content">
+                        <span class="news-date">10 марта 2026</span>
+                        <h3>Российский рынок мотоциклов вырос в 3 раза с 2022 года и продолжает стремительно расти</h3>
+                        <p>Согласно статистике «Автостата», на российском моторынке происходит нечто невероятное: после большого "передела" рынка летом 2022 года, открылся новый потенциал, которого прежде никогда не было.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Что такое <span class="red-text">МотоРоссия</span> 2026?</h2>
+                    <p>МотоРоссия 2026 — это новый этап в истории мотоциклетных гонок с акцентом на экологичность и высокие технологии. В чемпионате представлены мотоциклы с гибридными силовыми установками.</p>
+                    <p>Сезон 2026 года включает 5 этапов в 2 городах. Максимальная скорость мотоциклов превышает 370 км/ч благодаря новым аэродинамическим решениям.</p>
+                    
+                    <h3>Технические особенности МотоРоссия 2026</h3>
+                    <ul class="features-list">
+                        <li><strong>Мощность двигателя:</strong> 300+ л.с. с гибридной системой</li>
+                        <li><strong>Вес мотоцикла:</strong> Минимум 250 кг (включая гонщика)</li>
+                        <li><strong>Тормозная система:</strong> Углерод-керамические диски с рекуперацией</li>
+                        <li><strong>Электронные системы:</strong> ABS помощник, адаптивная подвеска</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <h3>372 <br> км/ч</h3>
+                        <p>Максимальная скорость</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>11 классов</h3>
+                        <p>В сезоне 2026 года</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>25 команд</h3>
+                        <p>Участвуют в чемпионате</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>40% топлива</h3>
+                        <p>Биотопливо в смеси</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="leaders-section">
+        <div class="container">
+            <h2 class="section-title">Лидеры чемпионата <span class="red-text">2025</span></h2>
+            
+            <div class="leaders-tables-container">
+                <div class="leaders-table-wrapper">
+                    <div class="table-caption">
+                        <i class="fas fa-tachometer-alt"></i> Лидеры чемпионата 2025 в классе Superbike
+                    </div>
+                    <div class="leaders-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Позиция</th>
+                                    <th>Номер участника</th>
+                                    <th>Фамилия Имя</th>
+                                    <th>Очки</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>№65</td>
+                                    <td>Леонов Владимир</td>
+                                    <td>78</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>№76</td>
+                                    <td>Юрченко Макар</td>
+                                    <td>76</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>№67</td>
+                                    <td>Еремин Антон</td>
+                                    <td>46</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="leaders-table-wrapper">
+                    <div class="table-caption">
+                        <i class="fas fa-tachometer-alt"></i> Лидеры чемпионата 2025 в классе Supersport
+                    </div>
+                    <div class="leaders-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Позиция</th>
+                                    <th>Номер участника</th>
+                                    <th>Фамилия Имя</th>
+                                    <th>Очки</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>№95</td>
+                                    <td>Седин Дмитрий</td>
+                                    <td>72</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>№67</td>
+                                    <td>Гордейчук Владислав</td>
+                                    <td>65</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>№96</td>
+                                    <td>Федоров Антон</td>
+                                    <td>46</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <div class="leaders-table-wrapper">
+                    <div class="table-caption">
+                        <i class="fas fa-tachometer-alt"></i> Лидеры чемпионата 2025 в классе Supersport 300
+                    </div>
+                    <div class="leaders-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Позиция</th>
+                                    <th>Номер участника</th>
+                                    <th>Фамилия Имя</th>
+                                    <th>Очки</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>№42</td>
+                                    <td>Колпакова Екатерина</td>
+                                    <td>86</td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>№181</td>
+                                    <td>Касаткин Вячеслав</td>
+                                    <td>67</td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>№212</td>
+                                    <td>Петрукович Сергей</td>
+                                    <td>50</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html">
+                        <span>Мото<span class="red-text">Россия</span></span>
+                    </a>
+                    <p>Сайт посвящен миру мотоциклетных гонок МотоРоссия</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Страницы</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="races.html">Календарь событий</a></li>
+                        <li><a href="shop.html">Сувениры</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Контакты</h3>
+                    <p>Email: info@motorossiya2026.com</p>
+                    <p>Телефон: +7 (999) 777-44-22</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+<script src="js/main.js"></script>
+<script src="js/countdown.js"></script>
+<script src="js/welcome-modal.js"></script>
+</body>
+</html>

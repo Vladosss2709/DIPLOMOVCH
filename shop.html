@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>МотоРоссия - Сувениры</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <a href="index.html">
+                    <span>Мото<span class="red-text">Россия</span></span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="races.html">Календарь событий</a></li>
+                <li><a href="shop.html" class="active">Сувениры</a></li>
+            </ul>
+            <div class="cart-icon-wrapper">
+                <div class="cart-icon" id="cartIcon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </div>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-sidebar-header">
+            <h3><i class="fas fa-shopping-cart"></i> Корзина</h3>
+            <button class="cart-close" id="cartClose">&times;</button>
+        </div>
+        <div class="cart-sidebar-items" id="cartItems">
+            <p class="empty-cart-msg">Корзина пуста</p>
+        </div>
+        <div class="cart-sidebar-footer">
+            <div class="cart-total">
+                <span>Итого:</span>
+                <span id="cartTotal">0 ₽</span>
+            </div>
+            <button class="btn checkout-btn" id="checkoutBtn">Оформить заказ</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <div class="product-modal" id="productModal">
+        <div class="product-modal-content">
+            <span class="product-close-modal" id="productModalClose">&times;</span>
+            <div id="modalProductContent"></div>
+        </div>
+    </div>
+
+    <div class="phone-modal" id="phoneModal">
+        <div class="phone-modal-content">
+            <div class="phone-modal-header">
+                <h3>Оформление заказа</h3>
+                <button class="phone-modal-close" id="phoneModalClose">&times;</button>
+            </div>
+            <div class="phone-modal-body">
+                <p>Введите ваш номер телефона, и мы свяжемся с вами для подтверждения заказа:</p>
+                <input type="tel" id="phoneInput" placeholder="+7 (___)-___-__-__" class="phone-input">
+            </div>
+            <div class="phone-modal-footer">
+                <button class="btn cancel-btn" id="cancelOrderBtn">Отмена</button>
+                <button class="btn submit-order-btn" id="submitOrderBtn">Отправить</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="hero small-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>СУВЕНИРНЫЙ <span class="red-text">МАГАЗИН</span></h1>
+                <p>Официальная продукция сезона 2026 и коллекционные товары</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="shop-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Официальная <span class="red-text">продукция</span></h2>
+                <p class="section-subtitle">Коллекционные товары и мерч нового сезона</p>
+            </div>
+            
+            <div class="shop-filters">
+                <button class="shop-filter-btn active" data-filter="all">Все товары</button>
+                <button class="shop-filter-btn" data-filter="clothing">Одежда</button>
+                <button class="shop-filter-btn" data-filter="accessories">Аксессуары</button>
+                <button class="shop-filter-btn" data-filter="models">Коллекционные модели</button>
+            </div>
+            
+            <div class="shop-grid">
+                <div class="product-card" data-category="clothing" data-id="1" data-name="Футболка Ducati Team 2026" data-price="2899" data-description="Официальная футболка Ducati Team сезона 2026 с новым дизайном и логотипом. Высококачественный хлопок, принт устойчив к стирке.">
+                    <div class="product-img">
+                        <img src="foto/thit.png" alt="Футболка Ducati Team 2026">
+                    </div>
+                    <div class="product-info">
+                        <h3>Футболка Ducati Team 2026</h3>
+                        <p>Официальная футболка Ducati Team сезона 2026 с новым дизайном и логотипом</p>
+                        <div class="product-price">
+                            <span class="price">2 899 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="clothing" data-id="2" data-name="Технологичная ветровка Yamaha Team 2026" data-price="5799" data-description="Ветровка Yamaha Team из водоотталкивающего материала с вентиляцией. Идеально подходит для прохладной погоды.">
+                    <div class="product-img">
+                        <img src="foto/yam.png" alt="Ветровка Yamaha">
+                    </div>
+                    <div class="product-info">
+                        <h3>Технологичная ветровка Yamaha Team 2026</h3>
+                        <p>Ветровка Yamaha Team</p>
+                        <div class="product-price">
+                            <span class="price">5 799 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="clothing" data-id="3" data-name="Худи Monster Energy" data-price="4499" data-description="Теплое худи из переработанных материалов с принтом Monster Energy 2026. Уютный и стильный выбор для фанатов.">
+                    <div class="product-img">
+                        <img src="foto/mon.png" alt="Худи Monster Energy">
+                    </div>
+                    <div class="product-info">
+                        <h3>Худи Monster Energy</h3>
+                        <p>Теплое худи из переработанных материалов с принтом "Monster Energy 2026"</p>
+                        <div class="product-price">
+                            <span class="price">4 499 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="clothing" data-id="4" data-name="Спортивные шорты Valentino Rossi" data-price="7999" data-description="Ультралегкие шорты из дышащей ткани с логотипами Valentino Rossi. Отлично подходят для активного отдыха.">
+                    <div class="product-img">
+                        <img src="foto/val.png" alt="Шорты Valentino Rossi">
+                    </div>
+                    <div class="product-info">
+                        <h3>Спортивные шорты Valentino Rossi</h3>
+                        <p>Ультралегкие шорты из дышащей ткани с логотипами Valentino Rossi</p>
+                        <div class="product-price">
+                            <span class="price">7 999 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="clothing" data-id="5" data-name="Футболка Valentino Rossi Team" data-price="3299" data-description="Официальная футболка команды VR46 Racing Valentino Rossi. Качественный хлопок, яркий принт.">
+                    <div class="product-img">
+                        <img src="foto/vaaa.png" alt="Футболка Valentino Rossi">
+                    </div>
+                    <div class="product-info">
+                        <h3>Футболка Valentino Rossi Team</h3>
+                        <p>Официальная футболка команды VR46 Racing Valentino Rossi</p>
+                        <div class="product-price">
+                            <span class="price">3 299 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="clothing" data-id="6" data-name="Ветровка Honda Team" data-price="6499" data-description="Точная копия ветровки гоночной команды Honda Team 2024 с водоотталкивающим покрытием. Стиль и комфорт.">
+                    <div class="product-img">
+                        <img src="foto/hon.png" alt="Ветровка Honda">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ветровка Honda Team</h3>
+                        <p>Точная копия ветровки гоночной команды Honda Team 2024 с водоотталкивающим покрытием</p>
+                        <div class="product-price">
+                            <span class="price">6 499 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-id="7" data-name="Бейсболка Aprilia Racing" data-price="1899" data-description="Хлопковая бейсболка с вышитым логотипом Aprilia Racing и регулятором размера. Унисекс.">
+                    <div class="product-img">
+                        <img src="foto/cap.png" alt="Бейсболка Aprilia">
+                    </div>
+                    <div class="product-info">
+                        <h3>Бейсболка Aprilia Racing</h3>
+                        <p>Хлопковая бейсболка с вышитым логотипом Aprilia Racing и регулятором размера</p>
+                        <div class="product-price">
+                            <span class="price">1 899 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-id="8" data-name="Панама Valentino Rossi" data-price="1499" data-description="Легкая панама VR46 Racing Valentino Rossi с фирменной лентой и козырьком. Защита от солнца в стиле.">
+                    <div class="product-img">
+                        <img src="foto/var.png" alt="Панама Valentino Rossi">
+                    </div>
+                    <div class="product-info">
+                        <h3>Панама Valentino Rossi</h3>
+                        <p>Легкая панама VR46 Racing Valentino Rossi с фирменной лентой и козырьком</p>
+                        <div class="product-price">
+                            <span class="price">1 499 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-id="9" data-name="Шапка Ducati Lenovo Team" data-price="1699" data-description="Теплая вязаная шапка с двойным слоем акрила и нашивкой Ducati Lenovo Team. Согреет в холодную погоду.">
+                    <div class="product-img">
+                        <img src="foto/sas.png" alt="Шапка Ducati">
+                    </div>
+                    <div class="product-info">
+                        <h3>Шапка Ducati Lenovo Team</h3>
+                        <p>Теплая вязаная шапка с двойным слоем акрила и нашивкой Ducati Lenovo Team</p>
+                        <div class="product-price">
+                            <span class="price">1 699 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-id="10" data-name="Кепка El Diablo" data-price="2299" data-description="Спонсорская кепка команды El Diablo с сетчатой вставкой. Отличный выбор для лета.">
+                    <div class="product-img">
+                        <img src="foto/dia.png" alt="Кепка El Diablo">
+                    </div>
+                    <div class="product-info">
+                        <h3>Кепка El Diablo</h3>
+                        <p>Спонсорская кепка команды El Diablo с сетчатой вставкой</p>
+                        <div class="product-price">
+                            <span class="price">2 299 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-id="11" data-name="Панама Yamaha Racing" data-price="1799" data-description="Стильная панама в цветах команды Yamaha. Легкая и дышащая.">
+                    <div class="product-img">
+                        <img src="foto/panm.png" alt="Панама Yamaha">
+                    </div>
+                    <div class="product-info">
+                        <h3>Панама Yamaha Racing</h3>
+                        <p>Стильная панама в цветах команды Yamaha</p>
+                        <div class="product-price">
+                            <span class="price">1 799 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" data-id="12" data-name="Шапка Aprilia Racing" data-price="2099" data-description="Флисовая шапка с логотипом Aprilia Racing Team. Теплая и комфортная.">
+                    <div class="product-img">
+                        <img src="foto/shap.png" alt="Шапка Aprilia">
+                    </div>
+                    <div class="product-info">
+                        <h3>Шапка Aprilia Racing</h3>
+                        <p>Флисовая шапка с логотипом Aprilia Racing Team</p>
+                        <div class="product-price">
+                            <span class="price">2 099 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="models" data-id="13" data-name="Флаг Enea Bastianini" data-price="2499" data-description="Большой флаг Enea Bastianini из полиэстера 150x90 см с люверсами для крепления. Отличный подарок для фаната.">
+                    <div class="product-img">
+                        <img src="foto/flag.png" alt="Флаг Enea Bastianini">
+                    </div>
+                    <div class="product-info">
+                        <h3>Флаг Enea Bastianini</h3>
+                        <p>Большой флаг Enea Bastianini из полиэстера 150x90 см с люверсами для крепления</p>
+                        <div class="product-price">
+                            <span class="price">2 499 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="models" data-id="14" data-name="Suzuki GSXS 750 1:12" data-price="7999" data-description="Коллекционная детализированная модель Suzuki GSXS 750 в масштабе 1:12. Высокое качество изготовления.">
+                    <div class="product-img">
+                        <img src="foto/suz.png" alt="Suzuki модель">
+                    </div>
+                    <div class="product-info">
+                        <h3>Suzuki GSXS 750 1:12</h3>
+                        <p>Коллекционная детализированная модель Suzuki GSXS 750 в масштабе 1:12</p>
+                        <div class="product-price">
+                            <span class="price">7 999 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="models" data-id="15" data-name="Kawasaki Z1000SX 1:12" data-price="6499" data-description="Коллекционная детализированная модель Kawasaki Z1000SX в масштабе 1:12. Идеально для коллекции.">
+                    <div class="product-img">
+                        <img src="foto/kawa.png" alt="Kawasaki модель">
+                    </div>
+                    <div class="product-info">
+                        <h3>Kawasaki Z1000SX 1:12</h3>
+                        <p>Коллекционная детализированная модель Kawasaki Z1000SX в масштабе 1:12</p>
+                        <div class="product-price">
+                            <span class="price">6 499 ₽</span>
+                        </div>
+                        <div class="product-buttons">
+                            <button class="btn product-detail-btn">Подробнее</button>
+                            <button class="btn add-to-cart-btn">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="simple-contact">
+                <h3>Контакты магазина МотоРоссия 2026</h3>
+                <div class="contact-icons">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Телефон</h4>
+                            <p>+7 (999) 765-43-21</p>
+                        </div>
+                    </div>
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>shop@motorossiya2026.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-icon">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Часы работы</h4>
+                            <p>Пн-Вс: 10:00-22:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index.html">
+                        <span>Мото<span class="red-text">Россия</span></span>
+                    </a>
+                    <p>Сайт посвящен миру мотоциклетных гонок МотоРоссия 2026</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Страницы</h3>
+                    <ul>
+                        <li><a href="index.html">Главная</a></li>
+                        <li><a href="races.html">Календарь событий</a></li>
+                        <li><a href="shop.html">Сувениры</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Контакты</h3>
+                    <p>Email: info@motorossiya2026.com</p>
+                    <p>Телефон: +7 (999) 777-44-22</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/shop-cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
